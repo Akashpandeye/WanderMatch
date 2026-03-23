@@ -7,12 +7,8 @@ export const tripSchema = z.object({
   description: z.string().max(500, "Description cannot exceed 500 characters"),
   travel_styles: z.array(z.string()).min(1, "Select at least one travel style"),
   difficulty: z.enum(["Easy", "Moderate", "Challenging", "Extreme"]),
-  start_date: z.date({
-    required_error: "A start date is required.",
-  }),
-  end_date: z.date({
-    required_error: "An end date is required.",
-  }),
+  start_date: z.date(),
+  end_date: z.date(),
   num_days: z.number().min(1, "Trip must be at least 1 day"),
   people_needed: z.number().min(1, "Need at least 1 person").max(20, "Maximum 20 people"),
   budget_per_person: z.number().min(0, "Budget cannot be negative").optional(),

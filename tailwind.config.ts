@@ -8,10 +8,48 @@ const config: Config = {
   ],
   darkMode: "class",
   theme: {
+    container: {
+      center: true,
+      padding: "2rem",
+      screens: {
+        "2xl": "1400px",
+      },
+    },
     extend: {
       colors: {
-        background: "var(--background)",
-        foreground: "var(--foreground)",
+        border: "oklch(var(--border) / <alpha-value>)",
+        input: "oklch(var(--input) / <alpha-value>)",
+        ring: "oklch(var(--ring) / <alpha-value>)",
+        background: "oklch(var(--background) / <alpha-value>)",
+        foreground: "oklch(var(--foreground) / <alpha-value>)",
+        primary: {
+          DEFAULT: "oklch(var(--primary) / <alpha-value>)",
+          foreground: "oklch(var(--primary-foreground) / <alpha-value>)",
+        },
+        secondary: {
+          DEFAULT: "oklch(var(--secondary) / <alpha-value>)",
+          foreground: "oklch(var(--secondary-foreground) / <alpha-value>)",
+        },
+        destructive: {
+          DEFAULT: "oklch(var(--destructive) / <alpha-value>)",
+          foreground: "oklch(var(--destructive-foreground) / <alpha-value>)",
+        },
+        muted: {
+          DEFAULT: "oklch(var(--muted) / <alpha-value>)",
+          foreground: "oklch(var(--muted-foreground) / <alpha-value>)",
+        },
+        accent: {
+          DEFAULT: "oklch(var(--accent) / <alpha-value>)",
+          foreground: "oklch(var(--accent-foreground) / <alpha-value>)",
+        },
+        popover: {
+          DEFAULT: "oklch(var(--popover) / <alpha-value>)",
+          foreground: "oklch(var(--popover-foreground) / <alpha-value>)",
+        },
+        card: {
+          DEFAULT: "oklch(var(--card) / <alpha-value>)",
+          foreground: "oklch(var(--card-foreground) / <alpha-value>)",
+        },
         "tertiary-dim": "#205a65",
         "on-surface-variant": "#5a6060",
         "on-secondary-fixed": "#3b413e",
@@ -35,7 +73,6 @@ const config: Config = {
         "outline-variant": "#adb3b2",
         "outline": "#767c7b",
         "on-secondary-container": "#4d5350",
-        "secondary": "#5a605d",
         "surface-dim": "#d6dbda",
         "on-primary-fixed": "#2c4438",
         "on-tertiary-container": "#205b65",
@@ -55,9 +92,7 @@ const config: Config = {
         "error-dim": "#67040d",
         "on-tertiary-fixed": "#034852",
         "on-surface": "#2e3433",
-        "primary": "#4c6557",
         "on-tertiary": "#edfbff",
-        "error": "#a83836",
         "tertiary-fixed": "#b7effb",
         "tertiary": "#2e6771",
         "surface-variant": "#dee4e2",
