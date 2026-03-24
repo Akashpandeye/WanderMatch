@@ -1,6 +1,15 @@
 -- Create extension for UUIDs
 CREATE EXTENSION IF NOT EXISTS "uuid-ossp";
 
+-- 0. Cleanup existing tables (if re-running the script)
+DROP TABLE IF EXISTS saved_trips CASCADE;
+DROP TABLE IF EXISTS join_requests CASCADE;
+DROP TABLE IF EXISTS trip_tags CASCADE;
+DROP TABLE IF EXISTS tags CASCADE;
+DROP TABLE IF EXISTS trip_photos CASCADE;
+DROP TABLE IF EXISTS trips CASCADE;
+DROP TABLE IF EXISTS profiles CASCADE;
+
 -- 1. Tables
 
 -- profiles
